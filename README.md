@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hey, I'm Nick 👋
 
-<!--
-**Nikolas-Kop/Nikolas-Kop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering & Informatics Student at the **University of Patras** 🇬🇷
 
-Here are some ideas to get you started:
+I'm a student exploring the world of computer science, engineering, and technology. I enjoy understanding how things work, experimenting with new technologies, and building things along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Interests
+- 💻 Software Development
+- 🌐 Web Development & UI/UX Design
+- ⚙️ Computer Systems & Hardware
+- 🎨 Creative Coding & 3D Web Experiences
+- 🐧 Linux & Open Source
+
+### 🛠️ Technologies & Tools
+
+**Currently exploring and learning:**
+
+- Languages: C, Python, JavaScript
+- Tools: Git, GitHub, VS Code, Linux
+- Web: HTML, CSS, Three.js
+
+### 📚 Currently
+- Studying Computer Engineering at University of Patras.
+- Exploring different areas of software and computer engineering.
+- Working on university projects and personal experiments.
+- Always curious to learn something new.
+
+### 📫 Connect with me
+
+- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+
+---
+
+*"Building, breaking, learning, and building again."*
