@@ -122,13 +122,15 @@ $ echo "Always learning."
 
 <sub>© Nick · Built with curiosity.</sub>
 
-</div>
+<div align="center">
+
 ```text
-[ SYSTEM STATUS: ONLINE ]
-[ LOCATION: GREECE ]
-[ STATUS: KEEP BUILDING... ]
+       [ SYSTEM STATUS: ONLINE ]
+       [ LOCATION: GREECE    ]
+       [ USER: NIKOLAS-KOP   ]
 ```
 
-**Thanks for visiting my corner of the internet.**
+**THANKS FOR VISITING MY CORNER OF THE INTERNET.**
+
 
 </div>
