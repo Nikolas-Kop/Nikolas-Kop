@@ -1,34 +1,141 @@
-# Hey, I'm Nick 👋
+```text
+███╗   ██╗██╗ ██████╗██╗  ██╗
+████╗  ██║██║██╔════╝██║ ██╔╝
+██╔██╗ ██║██║██║     █████╔╝
+██║╚██╗██║██║██║     ██╔═██╗
+██║ ╚████║██║╚██████╗██║  ██╗
+╚═╝  ╚═══╝╚═╝ ╚═════╝╚═╝  ╚═╝
 
-🎓 Computer Engineering & Informatics Student at the **University of Patras** 🇬🇷
+   C O M P U T E  •  C R E A T E  •  E X P L O R E
+```
 
-I'm a student exploring the world of computer science, engineering, and technology. I enjoy understanding how things work, experimenting with new technologies, and building things along the way.
+<div align="center">
 
-### 🚀 Interests
-- 💻 Software Development
-- 🌐 Web Development & UI/UX Design
-- ⚙️ Computer Systems & Hardware
-- 🎨 Creative Coding & 3D Web Experiences
-- 🐧 Linux & Open Source
+# こんにちは, I'm Nick.
 
-### 🛠️ Technologies & Tools
+**Computer Engineering Student · Developer in Progress**
 
-**Currently exploring and learning:**
+*University of Patras — CEID 🇬🇷*
 
-- Languages: C, Python, JavaScript
-- Tools: Git, GitHub, VS Code, Linux
-- Web: HTML, CSS, Three.js
+[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
 
-### 📚 Currently
-- Studying Computer Engineering at University of Patras.
-- Exploring different areas of software and computer engineering.
-- Working on university projects and personal experiments.
-- Always curious to learn something new.
-
-### 📫 Connect with me
-
-- GitHub: [@Nikolas-Kop](https://github.com/Nikolas-Kop)
+</div>
 
 ---
 
-*"Building, breaking, learning, and building again."*
+## `01` — ABOUT ME
+
+```yaml
+name: Nick
+location: Greece 🇬🇷
+education: Computer Engineering & Informatics
+university: University of Patras
+interests:
+  - Software Engineering
+  - Computer Systems & Hardware
+  - Web Development
+  - UI/UX & Creative Coding
+  - Linux & Open Source
+
+currently: Learning, experimenting and building.
+```
+
+I'm interested in understanding technology from the ground up — from low-level computer systems to creative experiences on the web.
+
+I enjoy experimenting with different technologies, solving problems and turning ideas into actual projects.
+
+---
+
+## `02` — TECH STACK
+
+<div align="center">
+
+**Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Web & Design**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+
+**Tools & Environment**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
+
+---
+
+## `03` — GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0d1117" />
+
+</div>
+
+---
+
+## `04` — CURRENTLY EXPLORING
+
+```bash
+$ whoami
+
+  CEID student
+  curious mind
+  aspiring developer
+
+$ cat interests.txt
+
+  > Computer Architecture
+  > Operating Systems
+  > Artificial Intelligence
+  > Web Technologies
+  > Creative Coding
+  > Open Source
+
+$ echo "Always learning."
+```
+
+---
+
+## `05` — PHILOSOPHY
+
+<div align="center">
+
+```text
+   "Per aspera ad astra."
+
+   Through hardships to the stars.
+```
+
+*Understand the fundamentals.
+Build things. Break things.
+Learn how to make them better.*
+
+</div>
+
+---
+
+<div align="center">
+
+```text
+[ SYSTEM STATUS: ONLINE ]
+[ LOCATION: GREECE ]
+[ STATUS: KEEP BUILDING... ]
+```
+
+**Thanks for visiting my corner of the internet.**
+
+</div>
