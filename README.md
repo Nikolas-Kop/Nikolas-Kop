@@ -112,30 +112,13 @@ $ echo "Always learning."
 
 ## `05` — BEYOND THE CODE
 
-                    .          .
-           .                   .       *
-                      .
-               *             .
-        .              .             .
-                   .        .
-                        *
-                       /|\
-                      / | \
-                     /  |  \
-                    /   |   \
-           _______/_____|_____\_______
-        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-     =======================================
-
-<sub>THE UNIVERSE IS JUST ANOTHER SYSTEM TO EXPLORE.</sub>
-
 <br/>
 
 <img src="./assets/cosmic-wave.webp" width="100%" alt="Cosmic horizon — light emerging from darkness" />
 
 <br/>
+
+<sub>THE UNIVERSE IS JUST ANOTHER SYSTEM TO EXPLORE.</sub>
 
 <sub>© Nick · Built with curiosity.</sub>
 
