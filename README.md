@@ -110,26 +110,36 @@ $ echo "Always learning."
 
 ---
 
-## `05` — PHILOSOPHY
+## `05` — BEYOND THE CODE
 
-<div align="center">
+                    .          .
+           .                   .       *
+                      .
+               *             .
+        .              .             .
+                   .        .
+                        *
+                       /|\
+                      / | \
+                     /  |  \
+                    /   |   \
+           _______/_____|_____\_______
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     =======================================
 
-```text
-   "Per aspera ad astra."
+<sub>THE UNIVERSE IS JUST ANOTHER SYSTEM TO EXPLORE.</sub>
 
-   Through hardships to the stars.
-```
+<br/>
 
-*Understand the fundamentals.
-Build things. Break things.
-Learn how to make them better.*
+<img src="./assets/cosmic-wave.webp" width="100%" alt="Cosmic horizon — light emerging from darkness" />
+
+<br/>
+
+<sub>© Nick · Built with curiosity.</sub>
 
 </div>
-
----
-
-<div align="center">
-
 ```text
 [ SYSTEM STATUS: ONLINE ]
 [ LOCATION: GREECE ]
