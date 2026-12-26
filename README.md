@@ -125,9 +125,7 @@ $ echo "Always learning."
 <div align="center">
 
 ```text
-       [ SYSTEM STATUS: ONLINE ]
-       [ LOCATION: GREECE    ]
-       [ USER: NIKOLAS-KOP   ]
+[ SYSTEM STATUS: ONLINE ] [ LOCATION: GREECE    ] [ USER: NIKOLAS-KOP   ]
 ```
 
 **THANKS FOR VISITING MY CORNER OF THE INTERNET.**
