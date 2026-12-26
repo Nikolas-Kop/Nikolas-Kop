@@ -77,9 +77,9 @@ I enjoy experimenting with different technologies, solving problems and turning 
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nikolas-Kop&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Nikolas-Kop&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikolas-Kop&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Nikolas-Kop&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=Nikolas-Kop&theme=tokyonight&hide_border=true&background=0d1117" />
 
