@@ -27,7 +27,7 @@ I'm a student exploring the world of computer science, engineering, and technolo
 
 ### 📫 Connect with me
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@Nikolas-Kop](https://github.com/Nikolas-Kop)
 
 ---
 
